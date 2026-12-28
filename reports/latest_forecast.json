@@ -1,62 +1,62 @@
 {
   "city": "Islamabad",
-  "issued_at": "2026-12-27T07:11:02.691480+00:00",
-  "data_through": "2026-12-27T07:00:00+00:00",
-  "data_age_hours": 0.2,
+  "issued_at": "2026-12-28T16:39:53.525074+00:00",
+  "data_through": "2026-12-28T16:00:00+00:00",
+  "data_age_hours": 0.7,
   "current_aqi": 155.0,
   "current_category": "Unhealthy",
   "forecast": [
     {
       "horizon_h": 24,
-      "valid_at": "2026-12-28T07:00:00+00:00",
-      "aqi": 136.6,
-      "aqi_upper_q90": 165.0,
+      "valid_at": "2026-12-29T16:00:00+00:00",
+      "aqi": 129.6,
+      "aqi_upper_q90": 146.0,
       "category": "Unhealthy for Sensitive Groups",
       "colour": "#ff7e00",
-      "alert": true,
-      "alert_reason": "90th-percentile forecast 165 exceeds 150",
+      "alert": false,
+      "alert_reason": null,
       "explanation": {
         "baseline": 111.6,
         "drivers": [
           {
             "feature": "us_aqi_t",
             "label": "AQI now",
-            "effect": 20.24
+            "effect": 23.19
           },
           {
-            "feature": "pm2_5_delta24_t",
-            "label": "PM2.5 change over 24h",
-            "effect": 3.46
-          },
-          {
-            "feature": "wind_rmean24_f_h24",
-            "label": "Wind, 24h average (forecast)",
-            "effect": 2.82
-          },
-          {
-            "feature": "us_aqi_lag168_t",
-            "label": "AQI 168h ago",
-            "effect": 2.41
-          },
-          {
-            "feature": "us_aqi_delta24_t",
-            "label": "AQI change over 24h",
-            "effect": -2.22
+            "feature": "temp_rmean72_f_h24",
+            "label": "Temperature, 72h average (forecast)",
+            "effect": 2.63
           },
           {
             "feature": "doy_cos_f_h24",
             "label": "Season (forecast)",
-            "effect": 2.12
+            "effect": 2.21
+          },
+          {
+            "feature": "ozone_lag1_t",
+            "label": "Ozone 1h ago",
+            "effect": -1.79
+          },
+          {
+            "feature": "pm2_5_lag1_t",
+            "label": "PM2.5 1h ago",
+            "effect": 1.72
+          },
+          {
+            "feature": "pm2_5_delta24_t",
+            "label": "PM2.5 change over 24h",
+            "effect": -1.7
           },
           {
             "feature": "us_aqi_lag48_t",
             "label": "AQI 48h ago",
-            "effect": 1.98
+            "effect": -1.62
           },
           {
-            "feature": "precip_rsum48_f_h24",
-            "label": "Rain, 48h total (forecast)",
-            "effect": -1.8
+            "feature": "pm25_pm10_ratio_t",
+            "label": "PM2.5 to PM10 ratio",
+            "effect": -1.59
           }
         ]
       },
@@ -66,68 +66,68 @@
           "selected_by": "best by RMSE",
           "metric": "RMSE",
           "score": 13.28232793252686,
-          "age_days": 106.0
+          "age_days": 107.4
         },
         "alert": {
           "version": 20,
           "selected_by": "best by alert_f1",
           "metric": "alert_f1",
           "score": 0.7731513083048918,
-          "age_days": 104.0
+          "age_days": 105.3
         }
       }
     },
     {
       "horizon_h": 48,
-      "valid_at": "2026-12-29T07:00:00+00:00",
-      "aqi": 124.3,
-      "aqi_upper_q90": 148.1,
+      "valid_at": "2026-12-30T16:00:00+00:00",
+      "aqi": 144.2,
+      "aqi_upper_q90": 153.4,
       "category": "Unhealthy for Sensitive Groups",
       "colour": "#ff7e00",
-      "alert": false,
-      "alert_reason": null,
+      "alert": true,
+      "alert_reason": "90th-percentile forecast 153 exceeds 150",
       "explanation": {
         "baseline": 111.8,
         "drivers": [
           {
             "feature": "temp_rmean72_f_h48",
             "label": "Temperature, 72h average (forecast)",
-            "effect": 8.98
+            "effect": 14.97
           },
           {
             "feature": "us_aqi_t",
             "label": "AQI now",
-            "effect": 7.8
+            "effect": 10.26
           },
           {
             "feature": "doy_cos_f_h48",
             "label": "Season (forecast)",
-            "effect": 5.12
+            "effect": 3.46
           },
           {
-            "feature": "temp_rmean24_f_h48",
-            "label": "Temperature, 24h average (forecast)",
-            "effect": -2.78
+            "feature": "us_aqi_rmean3_t",
+            "label": "AQI, 3h average",
+            "effect": 3.26
+          },
+          {
+            "feature": "us_aqi_lag24_t",
+            "label": "AQI 24h ago",
+            "effect": 3.16
           },
           {
             "feature": "us_aqi_rmean168_t",
             "label": "AQI, 168h average",
-            "effect": 2.42
+            "effect": 3.16
           },
           {
-            "feature": "us_aqi_lag72_t",
-            "label": "AQI 72h ago",
-            "effect": 2.37
+            "feature": "wind_rmean24_f_h48",
+            "label": "Wind, 24h average (forecast)",
+            "effect": -2.52
           },
           {
             "feature": "precip_rsum72_f_h48",
             "label": "Rain, 72h total (forecast)",
-            "effect": -2.31
-          },
-          {
-            "feature": "us_aqi_lag48_t",
-            "label": "AQI 48h ago",
-            "effect": 2.15
+            "effect": 2.5
           }
         ]
       },
@@ -137,68 +137,68 @@
           "selected_by": "best by RMSE",
           "metric": "RMSE",
           "score": 17.12627320612707,
-          "age_days": 115.5
+          "age_days": 116.9
         },
         "alert": {
           "version": 64,
           "selected_by": "best by alert_f1",
           "metric": "alert_f1",
           "score": 0.7435841193244132,
-          "age_days": 59.9
+          "age_days": 61.3
         }
       }
     },
     {
       "horizon_h": 72,
-      "valid_at": "2026-12-30T07:00:00+00:00",
-      "aqi": 133.7,
-      "aqi_upper_q90": 148.7,
+      "valid_at": "2026-12-31T16:00:00+00:00",
+      "aqi": 139.4,
+      "aqi_upper_q90": 153.7,
       "category": "Unhealthy for Sensitive Groups",
       "colour": "#ff7e00",
-      "alert": false,
-      "alert_reason": null,
+      "alert": true,
+      "alert_reason": "90th-percentile forecast 154 exceeds 150",
       "explanation": {
         "baseline": 111.7,
         "drivers": [
           {
             "feature": "temp_rmean72_f_h72",
             "label": "Temperature, 72h average (forecast)",
-            "effect": 10.54
+            "effect": 11.19
           },
           {
             "feature": "us_aqi_t",
             "label": "AQI now",
-            "effect": 8.34
+            "effect": 8.88
           },
           {
             "feature": "doy_cos_f_h72",
             "label": "Season (forecast)",
-            "effect": 6.5
+            "effect": 5.22
           },
           {
-            "feature": "dew_point_2m_f_h72",
-            "label": "Dew point (forecast)",
-            "effect": -3.85
+            "feature": "wind_rmean48_f_h72",
+            "label": "Wind, 48h average (forecast)",
+            "effect": -4.84
           },
           {
-            "feature": "us_aqi_rmin72_t",
-            "label": "AQI low in last 72h",
-            "effect": 3.08
+            "feature": "precip_rsum72_f_h72",
+            "label": "Rain, 72h total (forecast)",
+            "effect": 4.74
+          },
+          {
+            "feature": "month_f_h72",
+            "label": "Month (forecast)",
+            "effect": -3.1
           },
           {
             "feature": "us_aqi_rmean168_t",
             "label": "AQI, 168h average",
-            "effect": 2.69
+            "effect": 2.85
           },
           {
             "feature": "pm25_pm10_ratio_t",
             "label": "PM2.5 to PM10 ratio",
-            "effect": -2.54
-          },
-          {
-            "feature": "us_aqi_lag48_t",
-            "label": "AQI 48h ago",
-            "effect": 2.44
+            "effect": -2.8
           }
         ]
       },
@@ -208,24 +208,24 @@
           "selected_by": "best by RMSE",
           "metric": "RMSE",
           "score": 18.580617729161666,
-          "age_days": 118.7
+          "age_days": 120.1
         },
         "alert": {
           "version": 20,
           "selected_by": "best by alert_f1",
           "metric": "alert_f1",
           "score": 0.7489530526779811,
-          "age_days": 103.0
+          "age_days": 104.3
         }
       }
     }
   ],
   "warnings": [
-    "aqi_point_h24 v18 is 106 days old (threshold 14) - retraining may be stalled",
-    "aqi_alert_h24 v20 is 104 days old (threshold 14) - retraining may be stalled",
-    "aqi_point_h48 v7 is 116 days old (threshold 14) - retraining may be stalled",
-    "aqi_alert_h48 v64 is 60 days old (threshold 14) - retraining may be stalled",
-    "aqi_point_h72 v1 is 119 days old (threshold 14) - retraining may be stalled",
-    "aqi_alert_h72 v20 is 103 days old (threshold 14) - retraining may be stalled"
+    "aqi_point_h24 v18 is 107 days old (threshold 14) - retraining may be stalled",
+    "aqi_alert_h24 v20 is 105 days old (threshold 14) - retraining may be stalled",
+    "aqi_point_h48 v7 is 117 days old (threshold 14) - retraining may be stalled",
+    "aqi_alert_h48 v64 is 61 days old (threshold 14) - retraining may be stalled",
+    "aqi_point_h72 v1 is 120 days old (threshold 14) - retraining may be stalled",
+    "aqi_alert_h72 v20 is 104 days old (threshold 14) - retraining may be stalled"
   ]
 }
